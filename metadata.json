@@ -1,0 +1,6 @@
+{
+  "name": "VibePaper - Phone Wallpaper Generator",
+  "description": "Mobile-first 9:16 phone wallpaper generator powered by Gemini AI with vibe presets, instant remixing, full-screen lock screen preview, and high-res downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
